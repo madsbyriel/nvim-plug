@@ -1,6 +1,3 @@
-local tree = require('neo-tree.command')
-vim.keymap.set("n", "<leader>t", function ()
-	tree.execute({
-		toggle = true
-	})
-end)
+vim.keymap.set("n", "<leader>t", function()
+    require("neo-tree.command").execute({ toggle = true })
+end, { desc = "Toggle file tree" })

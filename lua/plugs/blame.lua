@@ -1,1 +1,1 @@
-require('blame').setup {}
+require("blame").setup({})
