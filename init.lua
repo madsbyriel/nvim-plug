@@ -17,7 +17,7 @@ for _, name in ipairs({
     "blame",
     "noice",
     "dap",
-    "supermaven",
+--    "supermaven",
 }) do
     require("plugs." .. name)
 end

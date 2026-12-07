@@ -21,6 +21,7 @@ Plug("nvim-mini/mini.nvim")
 Plug("nvim-lualine/lualine.nvim")
 Plug("folke/noice.nvim")
 Plug("nvim-neo-tree/neo-tree.nvim", { tag = "v3.x" })
+Plug("alessandropietrobelli/dotnet-tree.nvim")
 Plug("MeanderingProgrammer/render-markdown.nvim")
 Plug("FabijanZulj/blame.nvim")
 
@@ -46,7 +47,8 @@ Plug("hrsh7th/cmp-path")
 Plug("hrsh7th/cmp-cmdline")
 Plug("L3MON4D3/LuaSnip")
 Plug("saadparwaiz1/cmp_luasnip")
-Plug("supermaven-inc/supermaven-nvim")
+-- Plug("supermaven-inc/supermaven-nvim")
+
 
 -- Debugging
 Plug("mfussenegger/nvim-dap")

@@ -45,3 +45,9 @@ map("n", "<leader>bn", "<cmd>tabnew<CR>", { desc = "New empty tab" })
 
 -- Misc
 map("n", "<leader>cc", telescope("colorscheme"), { desc = "Pick colorscheme" })
+
+-- Copy filepath of current open buffer from root
+vim.keymap.set("n", "<leader>fp", function()
+  local path = vim.fn.expand('%:.')
+  vim.fn.setreg("+", path)
+end, { desc = "Show and copy full file path" })
