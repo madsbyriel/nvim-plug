@@ -49,6 +49,10 @@ Plug("L3MON4D3/LuaSnip")
 Plug("saadparwaiz1/cmp_luasnip")
 -- Plug("supermaven-inc/supermaven-nvim")
 
+-- AI assistant (Cursor-like)
+Plug("ColinKennedy/mega.logging")
+Plug("ColinKennedy/mega.cmdparse")
+Plug("yetone/avante.nvim", { branch = "main", ["do"] = "make" })
 
 -- Debugging
 Plug("mfussenegger/nvim-dap")
