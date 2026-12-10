@@ -46,6 +46,17 @@ map("n", "<leader>bn", "<cmd>tabnew<CR>", { desc = "New empty tab" })
 -- Misc
 map("n", "<leader>cc", telescope("colorscheme"), { desc = "Pick colorscheme" })
 
+-- Avante
+map("n", "<leader>aa", "<cmd>AvanteAsk<CR>", { desc = "Avante: Ask" })
+map("n", "<leader>ae", "<cmd>AvanteEdit<CR>", { desc = "Avante: Edit selection" })
+map("n", "<leader>at", "<cmd>AvanteToggle<CR>", { desc = "Avante: Toggle" })
+map("n", "<leader>ar", "<cmd>AvanteRefresh<CR>", { desc = "Avante: Refresh" })
+map("n", "<leader>an", "<cmd>AvanteChatNew<CR>", { desc = "Avante: New chat" })
+map("n", "<leader>ac", function() require("avante").toggle() end, { desc = "Avante: Toggle sidebar" })
+map("n", "<leader>af", function() require("avante").focus() end, { desc = "Avante: Focus sidebar" })
+map("n", "<leader>ax", "<cmd>AvanteClear<CR>", { desc = "Avante: Clear chat" })
+map("n", "<leader>as", "<cmd>AvanteStop<CR>", { desc = "Avante: Stop generation" })
+
 -- Copy filepath of current open buffer from root
 vim.keymap.set("n", "<leader>fp", function()
   local path = vim.fn.expand('%:.')
